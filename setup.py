@@ -6,18 +6,18 @@ setup(
     packages=find_packages(),
     install_requires=[
         'numpy==1.26.0',
-        'tqdm==4.66.1',
+        'tqdm==4.66.3',
         'glob2',
         'SimpleITK==2.3.0',
-        'pillow==10.0.1',
-        'pydicom==2.4.3',
+        'pillow==13.0.0',
+        'pydicom==2.4.5',
         'vtk==9.2.6',
         'vedo==2023.4.6',
         'scikit-image==0.22.0',
         'opencv-python==4.8.1.78',
         'pytest-shutil',
         'nibabel==3.2.2',
-        'scikit-learn==1.1.2'
+        'scikit-learn==1.5.0'
         # other libraries with their versions
     ],
     entry_points={
